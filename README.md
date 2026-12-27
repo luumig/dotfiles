@@ -13,23 +13,7 @@ i notice it still happens when it locks it with the bar hidden, it will then unl
 
 #### fonts
 
-i use `Iosevka Term Expanded` for monospace, `Inter` for sans-serif, `Lora` for sans serif, `Noto CJK` and `Noto Emoji` for extra symbols. i use `Iosevka Term Nerd` for nerd font symbols, and `Terminus TTF` for the bar and mew.
-
-since iosevka comes with bundled font families, i added this script under `/etc/fonts/conf.d/99-iosevka-term-expanded.conf`
-
-```
-<?xml version="1.0"?>
-<!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd">
-<fontconfig>
-	<match target="scan">
-		<test name="family"><string>Iosevka Term</string></test>
-		<test name="width"><const>expanded</const></test>
-		<edit name="family" mode="assign" binding="same">
-			<string>Iosevka Term Extended</string>
-		</edit>
-	</match>
-</fontconfig>
-```
+i switch between `Go Mono` and `Triplicate A` for monospace, `Hermes Maia 4` for sans-serif, `Valkyrie A` for serif, `Noto CJK` and `Noto Emoji` for extra symbols. i also use symbols only nerd font as a fallback font for all fonts (so i can actually use terminal symbols), and `Terminus TTF` for the bar and mew.
 
 #### power control
 
