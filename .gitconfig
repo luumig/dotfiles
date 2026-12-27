@@ -1,6 +1,6 @@
 [user]
     name = miguel
-    email = git@paramogi.world
+    email = git@luumig.world
     signingKey = ~/.ssh/id_ed25519.pub
 [core]
     editor = nvim
