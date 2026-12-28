@@ -33,6 +33,7 @@ alias gpl='git pull'
 alias gd='git diff'
 alias gds='git diff --staged'
 alias gl='git log'
+alias gra='git remote set-url --add'
 
 alias py='python3'
 
@@ -41,6 +42,5 @@ alias bt='bluetui'
 alias disk='gdu'
 
 export PATH=$PATH:/home/mogi/.local/bin
-export PATH=$PATH:/home/mogi/.cargo/bin
 
 [ "$TERM" = foot ] && cal
